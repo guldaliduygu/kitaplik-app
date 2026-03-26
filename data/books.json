@@ -1,0 +1,1030 @@
+{
+    "1": {
+        "title": "Sefiller",
+        "author": "Victor Hugo",
+        "genre": "Roman",
+        "pages": "1232",
+        "year": "1862",
+        "image": "Sefiller.jpg",
+        "comments": [
+            {
+                "user": "kesmalabeni",
+                "text": "5 yıldız verdi",
+                "date": "2025-05-13 19:49",
+                "rating": 5
+            },
+            {
+                "user": "kesmalabeni",
+                "text": "Tam bizlik",
+                "date": "2025-05-13 19:50"
+            },
+            {
+                "user": "kesmalabeni",
+                "text": "5 yıldız verildi.",
+                "date": "2025-05-13 20:25",
+                "rating": 5
+            },
+            {
+                "user": "a",
+                "text": "a",
+                "date": "2025-05-19 18:53"
+            },
+            {
+                "user": "a",
+                "text": "b",
+                "date": "2025-05-19 18:53"
+            },
+            {
+                "user": "a",
+                "text": "b",
+                "date": "2025-05-19 18:53"
+            }
+        ],
+        "description": "Jean Valjean'ın hapishaneden çıkışıyla başlayan, adalet ve merhamet temalı epik hikaye."
+    },
+    "2": {
+        "title": "Suç ve Ceza",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Roman",
+        "pages": "430",
+        "year": "1866",
+        "image": "Suç ve Ceza.jpg",
+        "comments": [
+            {
+                "user": "kesmalabeni",
+                "text": "çok iyi",
+                "date": "2025-05-13 20:01"
+            },
+            {
+                "user": "kesmalabeni",
+                "text": "5 yıldız verildi.",
+                "date": "2025-05-13 20:37",
+                "rating": 5
+            }
+        ],
+        "description": "Raskolnikov'un işlediği cinayet sonrası yaşadığı psikolojik buhran ve pişmanlık süreci."
+    },
+    "3": {
+        "title": "Savaş ve Barış",
+        "author": "Leo Tolstoy",
+        "genre": "Roman",
+        "pages": "1456",
+        "year": "1869",
+        "image": "Savaş ve Barış.jpg",
+        "comments": [],
+        "description": "Napolyon savaşları döneminde Rus aristokrasisinin yaşamı ve tarihsel olayların kesişimi."
+    },
+    "4": {
+        "title": "Karamazov Kardeşler",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Roman",
+        "pages": "880",
+        "year": "1880",
+        "image": "Karamazov Kardeşler.jpg",
+        "comments": [],
+        "description": "Bir babanın öldürülmesi etrafında şekillenen, inanç, ahlak ve insan doğasına dair derin sorgulamalar."
+    },
+    "5": {
+        "title": "Yeraltından Notlar",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Roman",
+        "pages": "320",
+        "year": "1864",
+        "image": "Yeraltından Notlar.jpg",
+        "comments": [],
+        "description": "Toplumdan dışlanmış bir adamın içsel çatışmalarını ve düşüncelerini anlattığı bir eser."
+    },
+    "6": {
+        "title": "Budala",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Roman",
+        "pages": "576",
+        "year": "1869",
+        "image": "Budala.jpg",
+        "comments": [
+            {
+                "user": "balci",
+                "text": "11",
+                "date": "2025-05-20 00:08"
+            }
+        ],
+        "description": "Saf bir prensi, Rus toplumunun ikiyüzlülüğü ve çıkarcılığı ile yüzleşirken anlatan bir roman."
+    },
+    "7": {
+        "title": "Ölüler Evinden Anılar",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Otobiyografi",
+        "pages": "400",
+        "year": "1862",
+        "image": "Ölüler Evinden Anılar.jpg",
+        "comments": [],
+        "description": "Dostoevsky'nin hapiste geçirdiği zaman diliminde yaşadığı deneyimlerin anlatıldığı bir eser."
+    },
+    "8": {
+        "title": "Beyaz Geceler",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Öykü",
+        "pages": "160",
+        "year": "1848",
+        "image": "Beyaz Geceler.jpg",
+        "comments": [],
+        "description": "Bir adamın, yalnızlık ve aşk arayışı içinde geçirdiği dört geceyi anlatan bir hikaye."
+    },
+    "9": {
+        "title": "Ölüm Cezası",
+        "author": "Fyodor Dostoevsky",
+        "genre": "Deneme",
+        "pages": "128",
+        "year": "1861",
+        "image": "Ölüm Cezası.jpg",
+        "comments": [],
+        "description": "Ölüm cezasının ahlaki ve toplumsal boyutlarını ele alan bir deneme."
+    },
+    "10": {
+        "title": "Beyaz Gemi",
+        "author": "Cengiz Aytmatov",
+        "genre": "Roman",
+        "pages": "208",
+        "year": "1970",
+        "image": "Beyaz Gemi.jpg",
+        "comments": [],
+        "description": "Çocukluk, dostluk ve kaybedilen masumiyet temalarını işleyen bir roman."
+    },
+    "11": {
+        "title": "Cemile",
+        "author": "Cengiz Aytmatov",
+        "genre": "Öykü",
+        "pages": "160",
+        "year": "1958",
+        "image": "Cemile.jpg",
+        "comments": [],
+        "description": "Sevgi ve sadakat üzerine dokunaklı bir öykü."
+    },
+    "12": {
+        "title": "Gün Olur Asra Bedel",
+        "author": "Cengiz Aytmatov",
+        "genre": "Roman",
+        "pages": "384",
+        "year": "1980",
+        "image": "Gün Olur Asra Bedel.jpg",
+        "comments": [],
+        "description": "Kültürel miras ve modern yaşam arasındaki çatışmayı anlatan bir eser."
+    },
+    "13": {
+        "title": "Elveda Gülsarı",
+        "author": "Cengiz Aytmatov",
+        "genre": "Roman",
+        "pages": "272",
+        "year": "1966",
+        "image": "Elveda Gülsarı.jpg",
+        "comments": [],
+        "description": "Bir insanın atıyla olan derin bağını ve ayrılığını anlatan bir roman."
+    },
+    "14": {
+        "title": "Fuji Yama",
+        "author": "Cengiz Aytmatov",
+        "genre": "Tiyatro",
+        "pages": "104",
+        "year": "2018",
+        "image": "Fuji Yama.jpg",
+        "comments": [],
+        "description": "Doğa ve insan ilişkisini sorgulayan bir tiyatro oyunu."
+    },
+    "15": {
+        "title": "Tutunamayanlar",
+        "author": "Oğuz Atay",
+        "genre": "Roman",
+        "pages": "724",
+        "year": "1971",
+        "image": "Tutunamayanlar.jpg",
+        "comments": [],
+        "description": "Modern insanın yalnızlığını ve tutunamama sorununu ele alan bir roman."
+    },
+    "16": {
+        "title": "Saatleri Ayarlama Enstitüsü",
+        "author": "Ahmet Hamdi Tanpınar",
+        "genre": "Roman",
+        "pages": "361",
+        "year": "1961",
+        "image": "Saatleri Ayarlama Enstitüsü.jpg",
+        "comments": [],
+        "description": "Zaman kavramının toplumsal ve bireysel boyutlarını sorgulayan bir eser."
+    },
+    "17": {
+        "title": "Çalıkuşu",
+        "author": "Reşat Nuri Güntekin",
+        "genre": "Roman",
+        "pages": "408",
+        "year": "1922",
+        "image": "Çalıkuşu.jpg",
+        "comments": [],
+        "description": "Bir öğretmenin yaşamı ve aşkı üzerine dokunaklı bir hikaye."
+    },
+    "18": {
+        "title": "Kuyucaklı Yusuf",
+        "author": "Sabahattin Ali",
+        "genre": "Roman",
+        "pages": "144",
+        "year": "1937",
+        "image": "Kuyucaklı Yusuf.jpg",
+        "comments": [],
+        "description": "Aşk, hayal kırıklığı ve toplumsal baskılar üzerine bir roman."
+    },
+    "19": {
+        "title": "Sinekli Bakkal",
+        "author": "Halide Edip Adıvar",
+        "genre": "Roman",
+        "pages": "200",
+        "year": "1936",
+        "image": "Sinekli Bakkal.jpg",
+        "comments": [],
+        "description": "Toplumsal değişim ve kadın hakları üzerine bir roman."
+    },
+    "20": {
+        "title": "Anayurt Oteli",
+        "author": "Yusuf Atılgan",
+        "genre": "Roman",
+        "pages": "102",
+        "year": "1973",
+        "image": "Anayurt Oteli.jpg",
+        "comments": [],
+        "description": "Bir otelde geçen yalnızlık ve yabancılaşma temalarını işleyen bir roman."
+    },
+    "21": {
+        "title": "Devlet Ana",
+        "author": "Kemal Tahir",
+        "genre": "Roman",
+        "pages": "454",
+        "year": "1967",
+        "image": "Devlet Ana.jpg",
+        "comments": [],
+        "description": "Osmanlı İmparatorluğu'nun çöküş dönemini anlatan bir eser."
+    },
+    "22": {
+        "title": "İnce Memed1",
+        "author": "Yaşar Kemal",
+        "genre": "Roman",
+        "pages": "416",
+        "year": "1955",
+        "image": "İnce Memed1.jpg",
+        "comments": [],
+        "description": "Köydeki adaletsizlikle mücadele eden bir kahramanın hikayesi."
+    },
+    "23": {
+        "title": "Yaban",
+        "author": "Yakup Kadri Karaosmanoğlu",
+        "genre": "Roman",
+        "pages": "192",
+        "year": "1932",
+        "image": "Yaban.jpg",
+        "comments": [],
+        "description": "Bir adamın köy yaşamına dönüşünü ve bu süreçte yaşadığı çatışmaları anlatan bir roman."
+    },
+    "24": {
+        "title": "Huzur",
+        "author": "Ahmet Hamdi Tanpınar",
+        "genre": "Roman",
+        "pages": "452",
+        "year": "1949",
+        "image": "Huzur.jpg",
+        "comments": [],
+        "description": "İstanbul'un karmaşası ve bireylerin huzur arayışını konu alan bir eser."
+    },
+    "25": {
+        "title": "Bereketli Topraklar Üzerinde",
+        "author": "Orhan Kemal",
+        "genre": "Roman",
+        "pages": "312",
+        "year": "1954",
+        "image": "Bereketli Topraklar Üzerinde.jpg",
+        "comments": [],
+        "description": "Tarım işçilerinin yaşamını ve mücadelelerini anlatan bir roman."
+    },
+    "26": {
+        "title": "Aylak Adam",
+        "author": "Yusuf Atılgan",
+        "genre": "Roman",
+        "pages": "140",
+        "year": "1959",
+        "image": "Aylak Adam.jpg",
+        "comments": [],
+        "description": "Bir adamın hayatta anlam arayışını ve varoluşsal sorgulamalarını ele alan bir roman."
+    },
+    "27": {
+        "title": "Mahur Beste",
+        "author": "Ahmet Hamdi Tanpınar",
+        "genre": "Roman",
+        "pages": "156",
+        "year": "1944",
+        "image": "Mahur Beste.jpg",
+        "comments": [],
+        "description": "Müzik, aşk ve toplumsal değişim üzerine bir roman."
+    },
+    "28": {
+        "title": "Acımak",
+        "author": "Reşat Nuri Güntekin",
+        "genre": "Roman",
+        "pages": "112",
+        "year": "1928",
+        "image": "Acımak.jpg",
+        "comments": [],
+        "description": "İnsanların acılarına duyulan merhameti konu alan bir eser."
+    },
+    "29": {
+        "title": "Tatarcık",
+        "author": "Halide Edip Adıvar",
+        "genre": "Roman",
+        "pages": "236",
+        "year": "1939",
+        "image": "Tatarcık.jpg",
+        "comments": [],
+        "description": "Bir genç kızın aşkı ve toplumun baskılarıyla mücadelesini anlatan bir roman."
+    },
+    "30": {
+        "title": "Zübük",
+        "author": "Aziz Nesin",
+        "genre": "Roman",
+        "pages": "180",
+        "year": "1961",
+        "image": "Zübük.jpg",
+        "comments": [],
+        "description": "Toplumun çürümüşlüğünü mizahi bir dille ele alan bir roman."
+    },
+    "31": {
+        "title": "Yalnızız",
+        "author": "Peyami Safa",
+        "genre": "Roman",
+        "pages": "232",
+        "year": "1951",
+        "image": "Yalnızız.jpg",
+        "comments": [],
+        "description": "Yalnızlık ve insan ilişkileri üzerine bir roman."
+    },
+    "32": {
+        "title": "Serenad",
+        "author": "Zülfü Livaneli",
+        "genre": "Roman",
+        "pages": "400",
+        "year": "2011",
+        "image": "Serenad.jpg",
+        "comments": [],
+        "description": "Aşk, müzik ve geçmişle yüzleşme temalarını işleyen bir roman."
+    },
+    "33": {
+        "title": "Eylül",
+        "author": "Mehmet Rauf",
+        "genre": "Roman",
+        "pages": "272",
+        "year": "1901",
+        "image": "Eylül.jpg",
+        "comments": [],
+        "description": "Aşk ve ayrılık üzerine bir roman."
+    },
+    "34": {
+        "title": "Fatih Harbiye",
+        "author": "Peyami Safa",
+        "genre": "Roman",
+        "pages": "128",
+        "year": "1931",
+        "image": "Fatih Harbiye.jpg",
+        "comments": [],
+        "description": "Doğu ve Batı kültürleri arasındaki çatışmayı anlatan bir roman."
+    },
+    "35": {
+        "title": "Yediçınar Yaylası",
+        "author": "Kemal Tahir",
+        "genre": "Roman",
+        "pages": "298",
+        "year": "1958",
+        "image": "Yediçınar Yaylası.jpg",
+        "comments": [],
+        "description": "Köy yaşamı ve insan ilişkileri üzerine bir roman."
+    },
+    "36": {
+        "title": "Şu Çılgın Türkler",
+        "author": "Turgut Özakman",
+        "genre": "Roman",
+        "pages": "473",
+        "year": "2005",
+        "image": "Şu Çılgın Türkler.jpg",
+        "comments": [],
+        "description": "Kurtuluş Savaşı dönemindeki Türk milletinin direnişini anlatan bir eser."
+    },
+    "37": {
+        "title": "Hayvan Çiftliği",
+        "author": "George Orwell",
+        "genre": "Distopya",
+        "pages": "152",
+        "year": "1945",
+        "image": "Hayvan Çiftliği.jpg",
+        "comments": [],
+        "description": "Siyasi alegori olarak hayvanların isyanını ve sonrasını anlatan bir roman."
+    },
+    "38": {
+        "title": "Bülbülü Öldürmek",
+        "author": "Harper Lee",
+        "genre": "Klasik",
+        "pages": "336",
+        "year": "1960",
+        "image": "Bülbülü Öldürmek.jpg",
+        "comments": [],
+        "description": "Irkçılık ve adalet temalarını işleyen bir roman."
+    },
+    "39": {
+        "title": "1984",
+        "author": "George Orwell",
+        "genre": "Distopya",
+        "pages": "328",
+        "year": "1949",
+        "image": "1984.jpg",
+        "comments": [],
+        "description": "Totaliter bir rejimde bireyin özgürlüğünü kaybetmesini anlatan bir eser."
+    },
+    "40": {
+        "title": "Simyacı",
+        "author": "Paulo Coelho",
+        "genre": "Roman",
+        "pages": "192",
+        "year": "1988",
+        "image": "Simyacı.jpg",
+        "comments": [],
+        "description": "Kişisel efsaneyi takip etmenin önemini vurgulayan bir hikaye."
+    },
+    "41": {
+        "title": "Körlük",
+        "author": "José Saramago",
+        "genre": "Modern Klasik",
+        "pages": "352",
+        "year": "1995",
+        "image": "Körlük.jpg",
+        "comments": [],
+        "description": "Bir şehirde aniden ortaya çıkan körlük salgını ve bunun toplum üzerindeki etkilerini anlatan bir roman."
+    },
+    "42": {
+        "title": "İnce Memed2",
+        "author": "Yaşar Kemal",
+        "genre": "Edebiyat",
+        "pages": "430",
+        "year": "1955",
+        "image": "İnce Memed2.jpg",
+        "comments": [],
+        "description": "İnce Memed'in mücadelesinin devamını ve toplumsal adaletsizlikle savaşını konu alan bir roman."
+    },
+    "43": {
+        "title": "Uçurtma Avcısı",
+        "author": "Khaled Hosseini",
+        "genre": "Roman",
+        "pages": "372",
+        "year": "2003",
+        "image": "Uçurtma Avcısı.jpg",
+        "comments": [],
+        "description": "Arkadaşlık, ihanet ve kurtuluş temalarını işleyen bir hikaye."
+    },
+    "44": {
+        "title": "Satranç",
+        "author": "Stefan Zweig",
+        "genre": "Novella",
+        "pages": "88",
+        "year": "1941",
+        "image": "Satranç.jpg",
+        "comments": [],
+        "description": "Bir satranç maçında iki zihin arasında geçen psikolojik çatışmayı anlatan kısa bir eser."
+    },
+    "45": {
+        "title": "Sineklerin Tanrısı",
+        "author": "William Golding",
+        "genre": "Allegori",
+        "pages": "224",
+        "year": "1954",
+        "image": "Sineklerin Tanrısı.jpg",
+        "comments": [],
+        "description": "Bir grup çocuğun ıssız bir adada yaşadığı hayatta kalma mücadelesinin ve insan doğasının karanlık yönlerinin keşfi."
+    },
+    "46": {
+        "title": "Dönüşüm",
+        "author": "Franz Kafka",
+        "genre": "Modern Klasik",
+        "pages": "112",
+        "year": "1915",
+        "image": "Dönüşüm.jpg",
+        "comments": [],
+        "description": "Gregor Samsa'nın bir sabah dev bir böceğe dönüşmesini ve bunun ailesi üzerindeki etkilerini anlatan bir hikaye."
+    },
+    "50": {
+        "title": "Yabancı",
+        "author": "Albert Camus",
+        "genre": "Varoluşçu",
+        "pages": "160",
+        "year": "1942",
+        "image": "Yabancı.jpg",
+        "comments": [],
+        "description": "Bireyin varoluşunu ve toplumla olan yabancılaşmasını sorgulayan bir roman."
+    },
+    "51": {
+        "title": "Baba",
+        "author": "Mario Puzo",
+        "genre": "Polisiye",
+        "pages": "448",
+        "year": "1969",
+        "image": "Baba.jpg",
+        "comments": [],
+        "description": "Bir mafya ailesinin iç dinamiklerini ve güç mücadelesini anlatan bir eser."
+    },
+    "52": {
+        "title": "Aşk",
+        "author": "Elif Şafak",
+        "genre": "Roman",
+        "pages": "419",
+        "year": "2009",
+        "image": "Aşk.jpg",
+        "comments": [],
+        "description": "Aşkın farklı boyutlarını ve kültürel etkileşimleri ele alan bir roman."
+    },
+    "53": {
+        "title": "Böyle Buyurdu Zerdüşt",
+        "author": "Friedrich Nietzsche",
+        "genre": "Felsefe",
+        "pages": "352",
+        "year": "1883",
+        "image": "Böyle Buyurdu Zerdüşt.jpg",
+        "comments": [],
+        "description": "Nietzsche'nin felsefi düşüncelerini Zerdüşt karakteri üzerinden aktardığı bir eser."
+    },
+    "54": {
+        "title": "Martı",
+        "author": "Anton Çehov",
+        "genre": "Tiyatro",
+        "pages": "96",
+        "year": "1896",
+        "image": "Martı.jpg",
+        "comments": [],
+        "description": "Sanat, aşk ve yaşam üzerine derin sorgulamalar içeren bir tiyatro oyunu."
+    },
+    "55": {
+        "title": "Denemeler",
+        "author": "Montaigne",
+        "genre": "Felsefe",
+        "pages": "480",
+        "year": "1580",
+        "image": "Denemeler.jpg",
+        "comments": [],
+        "description": "Kendini ve insan doğasını sorgulayan denemelerden oluşan bir eser."
+    },
+    "56": {
+        "title": "Yüzüklerin Efendisi",
+        "author": "J.R.R. Tolkien",
+        "genre": "Fantastik",
+        "pages": "1216",
+        "year": "1954",
+        "image": "Yüzüklerin Efendisi.jpg",
+        "comments": [],
+        "description": "Orta Dünya'da geçen epik bir macera ve dostluk hikayesi."
+    },
+    "57": {
+        "title": "Cesur Yeni Dünya",
+        "author": "Aldous Huxley",
+        "genre": "Distopya",
+        "pages": "288",
+        "year": "1932",
+        "image": "Cesur Yeni Dünya.jpg",
+        "comments": [],
+        "description": "Teknolojik kontrol ve toplumsal manipülasyonun eleştirisini yapan bir distopya."
+    },
+    "58": {
+        "title": "Zamanın Kısa Tarihi",
+        "author": "Stephen Hawking",
+        "genre": "Bilim",
+        "pages": "212",
+        "year": "1988",
+        "image": "Zamanın Kısa Tarihi.jpg",
+        "comments": [],
+        "description": "Evrenin doğası ve zamanın yapısı üzerine popüler bilim kitabı."
+    },
+    "59": {
+        "title": "Küçük Prens",
+        "author": "Antoine de Saint-Exupéry",
+        "genre": "Masal",
+        "pages": "96",
+        "year": "1943",
+        "image": "Küçük Prens.jpg",
+        "comments": [],
+        "description": "Büyüme, dostluk ve insan ilişkileri üzerine bir masal."
+    },
+    "60": {
+        "title": "İkna",
+        "author": "Jane Austen",
+        "genre": "Klasik Roman",
+        "pages": "279",
+        "year": "1818",
+        "image": "İkna.jpg",
+        "comments": [
+            {
+                "user": "kesmalabeni",
+                "text": "5 yıldız verdi",
+                "date": "2025-05-13 16:54",
+                "rating": 5
+            }
+        ],
+        "description": "İkna ve aşk üzerine bir roman."
+    },
+    "61": {
+        "title": "Nutuk",
+        "author": "Mustafa Kemal Atatürk",
+        "genre": "Tarih",
+        "pages": "900",
+        "year": "1927",
+        "image": "Nutuk.jpg",
+        "comments": [],
+        "description": "Türkiye Cumhuriyeti'nin kuruluşunu anlatan önemli bir tarihsel eser."
+    },
+    "62": {
+        "title": "Momo",
+        "author": "Michael Ende",
+        "genre": "Fantastik",
+        "pages": "304",
+        "year": "1973",
+        "image": "Momo.jpg",
+        "comments": [],
+        "description": "Zamanın değerini ve insan ilişkilerini konu alan fantastik bir hikaye."
+    },
+    "63": {
+        "title": "Vadideki Zambak",
+        "author": "Honoré de Balzac",
+        "genre": "Klasik",
+        "pages": "320",
+        "year": "1835",
+        "image": "Vadideki Zambak.jpg",
+        "comments": [],
+        "description": "Aşk, tutku ve toplumsal sınıflar arasındaki çatışmayı anlatan bir roman."
+    },
+    "64": {
+        "title": "Kopyalanmış Adam",
+        "author": "Jose Saramago",
+        "genre": "Roman",
+        "pages": "306",
+        "year": "1998",
+        "image": "Kopyalanmış Adam.jpg",
+        "comments": [],
+        "description": "Yüzeyin unutulmasını anlatır. İhtimaller kaosunun yaşamı işgal etmesini de anlatır. İkinin teke inme güdüsünü, asıl bunu anlatır."
+    },
+    "65": {
+        "title": "Kırmızı Pazartesi",
+        "author": "Gabriel Garcia Marquez",
+        "genre": "Roman",
+        "pages": "120",
+        "year": "1981",
+        "image": "Kırmızı Pazartesi.jpg",
+        "comments": [],
+        "description": "Bir cinayet hikayesinin toplum üzerindeki etkilerini anlatan kısa bir roman."
+    },
+    "66": {
+        "title": "Beyaz Diş",
+        "author": "Jack London",
+        "genre": "Macera",
+        "pages": "298",
+        "year": "1906",
+        "image": "Beyaz Diş.jpg",
+        "comments": [],
+        "description": "Bir kurt ile insan arasındaki dostluğu ve mücadeleyi konu alan bir roman."
+    },
+    "67": {
+        "title": "Drina Köprüsü",
+        "author": "Ivo Andriç",
+        "genre": "Tarihi Roman",
+        "pages": "352",
+        "year": "1945",
+        "image": "Drina Köprüsü.jpg",
+        "comments": [],
+        "description": "Bir köprünün etrafında gelişen olaylarla Balkanların tarihini anlatan bir roman."
+    },
+    "68": {
+        "title": "Sessiz Ev",
+        "author": "Orhan Pamuk",
+        "genre": "Roman",
+        "pages": "428",
+        "year": "1983",
+        "image": "Sessiz Ev.jpg",
+        "comments": [],
+        "description": "Bir ailenin hayatı ve Türkiye'nin toplumsal değişimi üzerine bir roman."
+    },
+    "69": {
+        "title": "Kör Baykuş",
+        "author": "Sadık Hidayet",
+        "genre": "Psikolojik Roman",
+        "pages": "144",
+        "year": "1937",
+        "image": "Kör Baykuş.jpg",
+        "comments": [],
+        "description": "Bireyin içsel çatışmalarını ve varoluşsal sorunlarını ele alan bir roman."
+    },
+    "70": {
+        "title": "Gece Yarısı Çocukları",
+        "author": "Salman Rüşdi",
+        "genre": "Büyülü Gerçekçilik",
+        "pages": "536",
+        "year": "1981",
+        "image": "Gece Yarısı Çocukları.jpg",
+        "comments": [],
+        "description": "Hindistan'ın bağımsızlığını ve çocukların hikayelerini büyülü bir dille anlatan bir roman."
+    },
+    "71": {
+        "title": "Gölgesizler",
+        "author": "Hasan Ali Toptaş",
+        "genre": "Postmodern",
+        "pages": "248",
+        "year": "1995",
+        "image": "Gölgesizler.jpg",
+        "comments": [],
+        "description": "Bireyin varoluşunu ve toplumsal yabancılaşmayı sorgulayan bir roman."
+    },
+    "72": {
+        "title": "Yılanların Öcü",
+        "author": "Fakir Baykurt",
+        "genre": "Köy Romanı",
+        "pages": "224",
+        "year": "1959",
+        "image": "Yılanların Öcü.jpg",
+        "comments": [],
+        "description": "Köy yaşamının zorluklarını ve insan ilişkilerini konu alan bir roman."
+    },
+    "73": {
+        "title": "Korkuyu Beklerken",
+        "author": "Oğuz Atay",
+        "genre": "Öykü",
+        "pages": "128",
+        "year": "1975",
+        "image": "Korkuyu Beklerken.jpg",
+        "comments": [],
+        "description": "Korku ve yalnızlık üzerine kısa öykülerden oluşan bir derleme."
+    },
+    "74": {
+        "title": "Kürk Mantolu Madonna",
+        "author": "Sabahattin Ali",
+        "genre": "Roman",
+        "pages": "160",
+        "year": "1943",
+        "image": "Kürk Mantolu Madonna.jpg",
+        "comments": [],
+        "description": "Aşkın ve kaybın derin duygularla işlendiği bir roman."
+    },
+    "75": {
+        "title": "Osmancık",
+        "author": "Tarık Buğra",
+        "genre": "Tarihi Roman",
+        "pages": "372",
+        "year": "1983",
+        "image": "Osmancık.jpg",
+        "comments": [],
+        "description": "Osmanlı İmparatorluğu'nun kuruluş dönemini anlatan bir roman."
+    },
+    "76": {
+        "title": "Fareler ve İnsanlar",
+        "author": "John Steinbeck",
+        "genre": "Roman",
+        "pages": "112",
+        "year": "1937",
+        "image": "Fareler ve İnsanlar.jpg",
+        "comments": [],
+        "description": "İki göçmen işçinin hayatta kalma mücadelesini anlatan bir hikaye."
+    },
+    "77": {
+        "title": "Anna Karenina",
+        "author": "Lev Tolstoy",
+        "genre": "Klasik",
+        "pages": "864",
+        "year": "1877",
+        "image": "Anna Karenina.jpg",
+        "comments": [],
+        "description": "Aşk, ihanet ve toplumsal normlar üzerine bir başyapıt."
+    },
+    "78": {
+        "title": "Madam Bovary",
+        "author": "Gustave Flaubert",
+        "genre": "Realist Roman",
+        "pages": "328",
+        "year": "1856",
+        "image": "Madam Bovary.jpg",
+        "comments": [],
+        "description": "Bir kadının hayal dünyası ve gerçek hayattaki hayal kırıklıklarını anlatan bir roman."
+    },
+    "79": {
+        "title": "Dava",
+        "author": "Franz Kafka",
+        "genre": "Varoluşçu",
+        "pages": "224",
+        "year": "1925",
+        "image": "Dava.jpg",
+        "comments": [],
+        "description": "Bir adamın anlamsız bir dava ile karşılaşmasını ve bu süreçte yaşadığı karmaşayı anlatan bir roman."
+    },
+    "80": {
+        "title": "Ulysses",
+        "author": "James Joyce",
+        "genre": "Modernist",
+        "pages": "732",
+        "year": "1922",
+        "image": "Ulysses.jpg",
+        "comments": [],
+        "description": "Bir gün içinde Dublin'de geçen olayları ve karakterlerin içsel düşüncelerini detaylı bir şekilde anlatan bir roman."
+    },
+    "81": {
+        "title": "Gazap Üzümleri",
+        "author": "John Steinbeck",
+        "genre": "Roman",
+        "pages": "464",
+        "year": "1939",
+        "image": "Gazap Üzümleri.jpg",
+        "comments": [],
+        "description": "Büyük Buhran döneminde bir ailenin yaşadığı zorlukları ve mücadeleyi anlatan bir roman."
+    },
+    "82": {
+        "title": "Yolda",
+        "author": "Jack Kerouac",
+        "genre": "Beat",
+        "pages": "320",
+        "year": "1957",
+        "image": "Yolda.jpg",
+        "comments": [],
+        "description": "Amerikan kültürünü ve özgürlük arayışını konu alan bir roman."
+    },
+    "83": {
+        "title": "Lolita",
+        "author": "Vladimir Nabokov",
+        "genre": "Roman",
+        "pages": "336",
+        "year": "1955",
+        "image": "Lolita.jpg",
+        "comments": [],
+        "description": "Ahlaki ve toplumsal tabulara meydan okuyan bir aşk hikayesi."
+    },
+    "84": {
+        "title": "Moby Dick",
+        "author": "Herman Melville",
+        "genre": "Macera",
+        "pages": "624",
+        "year": "1851",
+        "image": "Moby Dick.jpg",
+        "comments": [],
+        "description": "Bir balina avcısının takıntılı yolculuğunu ve insan doğasının derinliklerini anlatan bir roman."
+    },
+    "85": {
+        "title": "Puslu Kıtalar Atlası",
+        "author": "İhsan Oktay Anar",
+        "genre": "Kurgu",
+        "pages": "238",
+        "year": "1995",
+        "image": "Puslu Kıtalar Atlası.jpg",
+        "comments": [],
+        "description": "Uzun İhsan Efendi adlı bir haritacının dünyasını konu alır."
+    },
+    "86": {
+        "title": "Don Kişot",
+        "author": "Miguel de Cervantes",
+        "genre": "Klasik",
+        "pages": "1072",
+        "year": "1605",
+        "image": "Don Kişot.jpg",
+        "comments": [],
+        "description": "Bir adamın, okuduğu şövalye romanlarının etkisiyle gerçeklikten koparak bir şövalye gibi maceralara atılmasını anlatan bir eser."
+    },
+    "87": {
+        "title": "Gurur ve Önyargı",
+        "author": "Jane Austen",
+        "genre": "Roman",
+        "pages": "432",
+        "year": "1813",
+        "image": "Gurur ve Önyargı.jpg",
+        "comments": [],
+        "description": "Aşk, sınıf farklılıkları ve toplumsal normlar üzerine bir roman."
+    },
+    "88": {
+        "title": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "genre": "Roman",
+        "pages": "532",
+        "year": "1847",
+        "image": "Jane Eyre.jpg",
+        "comments": [],
+        "description": "Bir kadın karakterin bağımsızlık arayışını ve aşkını konu alan bir roman."
+    },
+    "89": {
+        "title": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "genre": "Gotik",
+        "pages": "416",
+        "year": "1847",
+        "image": "Wuthering Heights.jpg",
+        "comments": [],
+        "description": "Aşk, intikam ve tutku üzerine karanlık bir hikaye."
+    },
+    "90": {
+        "title": "Sherlock Holmes Serisi",
+        "author": "Arthur Conan Doyle",
+        "genre": "Polisiye",
+        "pages": "896",
+        "year": "1887",
+        "image": "Sherlock Holmes.jpg",
+        "comments": [],
+        "description": "Dünyanın en ünlü dedektifinin maceralarını anlatan bir seri."
+    },
+    "91": {
+        "title": "Araba Sevdası",
+        "author": "Recaizade Mahmut Ekrem",
+        "genre": "Kurgu",
+        "pages": "297",
+        "year": "1898",
+        "image": "Araba Sevdası.jpg",
+        "comments": [],
+        "description": " Bihruz Bey ve onun romantik aşkı konu edilmiştir. "
+    },
+    "92": {
+        "title": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "genre": "Bilim Kurgu",
+        "pages": "256",
+        "year": "1953",
+        "image": "Fahrenheit 451.jpg",
+        "comments": [],
+        "description": "Kitapların yasaklandığı bir dünyada, bir itfaiyecinin hikayesini anlatan bir roman."
+    },
+    "93": {
+        "title": "Otomatik Portakal",
+        "author": "Anthony Burgess",
+        "genre": "Distopik",
+        "pages": "192",
+        "year": "1962",
+        "image": "Otomatik Portakal.jpg",
+        "comments": [],
+        "description": "Şiddet ve özgür irade temalarını işleyen bir distopya."
+    },
+    "94": {
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "genre": "Bilim Kurgu",
+        "pages": "896",
+        "year": "1965",
+        "image": "Dune.jpg",
+        "comments": [],
+        "description": "Evrenin en değerli kaynağı olan baharatın kontrolü için yapılan mücadeleyi anlatan bir bilim kurgu klasiği."
+    },
+    "95": {
+        "title": "Harry Potter Felsefe Taşı",
+        "author": "J.K. Rowling",
+        "genre": "Fantastik",
+        "pages": "272",
+        "year": "1997",
+        "image": "Harry Potter Felsefe Taşı.jpg",
+        "comments": [],
+        "description": "Genç bir büyücünün Hogwarts'taki maceralarını ve dostluklarını konu alan bir seri."
+    },
+    "96": {
+        "title": "Psikiyatrist",
+        "author": "Wulf Dorn",
+        "genre": "Psikolojik gerilim",
+        "pages": "416",
+        "year": "2009",
+        "image": "Psikiyatrist.jpg",
+        "comments": [],
+        "description": " Kara Adam tarafından izlendiğini iddia eden hasta, gizemli biçimde, iz bırakmadan ortadan kaybolur."
+    },
+    "97": {
+        "title": "Kuyruklu Yıldız Altında Bir İzdivaç",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "genre": "Roman",
+        "pages": "240",
+        "year": "1912",
+        "image": "Kuyruklu Yıldız Altında Bir İzdivaç.jpg",
+        "comments": [],
+        "description": "Dünyaya çarpması ve kısa zaman içerisinde onu yok etmesi beklenen Halley yıldızının, İstanbul ahalisi üzerinde yarattığı etkiyi anlatıyor."
+    },
+    "98": {
+        "title": "Küçük Şeyler",
+        "author": "Samipaşazade Sezai",
+        "genre": "Öykü",
+        "pages": "88",
+        "year": "1891",
+        "image": "Küçük Şeyler.jpg",
+        "comments": [],
+        "description": "Sıradan insanın başına gelmesi muhtemel sıradan olayları, acıları, ümitleri, hayal kırıklıklarını, yani kimi hayat gerçeklerini ve bu gerçekler karşısında yaşanan duyguları ele alıyor."
+    },
+    "99": {
+        "title": "Sergüzeşt",
+        "author": "Samipaşazade Sezai ",
+        "genre": "Kurgu",
+        "pages": "152",
+        "year": "1887",
+        "image": "Sergüzeşt.jpg",
+        "comments": [],
+        "description": "Esaret konusunu ele alan ve bir paşazade ile cariyenin uygun görülmeyen aşkını anlatan kitabın kahramanı, Kafkasya'dan getirilip konaklarda halayık olarak çalıştırılan Dilber'dir."
+    },
+    "100": {
+        "title": "Ölü Canlar",
+        "author": "Nikolay Gogol",
+        "genre": "Roman",
+        "pages": "432",
+        "year": "1842",
+        "image": "Ölü Canlar.jpg",
+        "comments": [],
+        "description": "Rus toplumunun çürümüşlüğünü ve bürokrasisini eleştiren bir başyapıt. Çiçikov adlı karakterin 'ölü canlar' (köleler) satın alarak zengin olma planını konu alır."
+    }
+}

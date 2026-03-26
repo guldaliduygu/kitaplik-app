@@ -1,0 +1,111 @@
+{
+    "kesmalabeni": {
+        "name": "esmanur",
+        "surname": "muşlu",
+        "email": "esma.m",
+        "birthdate": "2005-11-15",
+        "location": "erzurum",
+        "password": "1234",
+        "age": 19,
+        "avatar": "kesmalabeni.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [
+            "balci"
+        ],
+        "notifications": []
+    },
+    "yelvty": {
+        "name": "duygu",
+        "surname": "güldali",
+        "email": "duygu@gmail.com",
+        "birthdate": "2005-06-10",
+        "location": "Ankara",
+        "password": "12",
+        "age": 19,
+        "avatar": "yelvty.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [],
+        "notifications": []
+    },
+    "balci": {
+        "name": "nisanur",
+        "surname": "balcıoğlu",
+        "email": "balci@gmail.com",
+        "birthdate": "2004-05-03",
+        "location": "İstanbul",
+        "password": "12",
+        "age": 21,
+        "avatar": "balci.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [
+            "kesmalabeni"
+        ],
+        "notifications": []
+    },
+    "saitalp": {
+        "name": "sait",
+        "surname": "alp",
+        "email": "saitalp@trabzon.edu.tr",
+        "birthdate": "1985-08-04",
+        "location": "Trabzon",
+        "password": "12",
+        "age": 39,
+        "avatar": "saitalp.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [],
+        "notifications": []
+    },
+    "oguzhan": {
+        "name": "oğuzhan",
+        "surname": "topal",
+        "email": "oguzhantopal@trabzon.edu.tr",
+        "birthdate": "1998-04-02",
+        "location": "Rize",
+        "password": "12",
+        "age": 27,
+        "avatar": "oguzhan.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [],
+        "notifications": []
+    },
+    "özge": {
+        "name": "özge",
+        "surname": "aydoğdu",
+        "email": "ozgeaydogdu@trabzon.edu.tr",
+        "birthdate": "1990-09-05",
+        "location": "Trabzon",
+        "password": "12",
+        "age": 34,
+        "avatar": "özge.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [],
+        "notifications": []
+    },
+    "hayati": {
+        "name": "hayati",
+        "surname": "türe",
+        "email": "hayatiture@trabzon.edu.tr",
+        "birthdate": "1982-04-02",
+        "location": "Trabzon",
+        "password": "12",
+        "age": 43,
+        "avatar": "hayati.jpg",
+        "libraries": {
+            "Okunacaklar": []
+        },
+        "friends": [],
+        "notifications": []
+    }
+}
